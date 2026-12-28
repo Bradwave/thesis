@@ -30,7 +30,7 @@ Ciò mi ha permesso di **integrare perfettamente** (ovvero _seamlessly_ in ingle
 
 ## Relazione
 
-Una realzione completa è disponibile a [questo link](https://bradwave.github.io/report/).
+Una relazione completa è disponibile a [questo link](https://bradwave.github.io/report/).
 
 ---
 
